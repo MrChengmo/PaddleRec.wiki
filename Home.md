@@ -1,4 +1,5 @@
 <p align="center">
+
 <img align="center" src="https://gitee.com/paddlepaddle/PaddleRec/raw/master/doc/imgs/logo.png">
 <p>
 <p align="center">
