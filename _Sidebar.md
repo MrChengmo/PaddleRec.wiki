@@ -1,5 +1,5 @@
 ### 项目背景
-* [推荐系统介绍](doc/rec_background.md)
+* [推荐系统介绍](https://github.com/MrChengmo/PaddleRec/wiki/推荐系统介绍)
 * [分布式深度学习介绍](doc/ps_background.md)
 
 ### 快速开始
