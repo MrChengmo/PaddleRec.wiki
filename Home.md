@@ -12,7 +12,7 @@
 
 <h2 align="center">什么是推荐系统?</h2>
 <p align="center">
-<img align="center" src="https://gitee.com/paddlepaddle/PaddleRec/raw/master/doc/rec-overview.png">
+<img align="center" src="https://gitee.com/paddlepaddle/PaddleRec/raw/master/doc/imgs/rec-overview.png">
 <p>
 
 - 推荐系统是在互联网信息爆炸式增长的时代背景下，帮助用户高效获得感兴趣信息的关键；
